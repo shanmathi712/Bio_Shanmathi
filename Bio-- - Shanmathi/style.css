@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+body {
+    font-family: Arial, sans-serif;
+    background: url("/Images/pexels-karolina-grabowska-4207488.jpg") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background: rgba(44, 62, 80, 0.9);
+    padding: 10px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(227, 211, 211, 0.85);
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-family: cursive;
+    font-size: 200%;
+    text-align: center;
+    color: #2c3e50;
+}
+
+p {
+    font-family: 'Alex Brush', Allura, Arizonia, cursive;
+    font-size: 25px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Horizontal scroll container for images */
+.image-scroll {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 10px 0;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* IE and Edge */
+}
+
+.image-scroll::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+.image-scroll img {
+    height: 300px; /* fixed height */
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.image-scroll img:hover {
+    transform: scale(1.05);
+}
+
+audio {
+    display: block;
+    margin: 10px auto 20px auto;
+}
